@@ -137,6 +137,8 @@ Open-source projects used in Melox include
 <summary><b>License and legal notice</b></summary>
 <br>
 
+Copyright © 2026 Shivank Thakur, for Melox's design and changes.
+
 Melox is released under the [GNU General Public License v3.0](LICENSE). Libraries and assets from others keep their own licenses.
 
 Melox is an independent music player. It is not affiliated with, endorsed by or sponsored by Google, YouTube or YouTube Music. All names, covers and trademarks belong to their owners. Please use it in line with the laws and service terms that apply to you.
