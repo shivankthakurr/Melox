@@ -6,6 +6,8 @@
 
 <a href="https://github.com/shivankthakurr/Melox/releases/latest"><img src="https://img.shields.io/github/v/release/shivankthakurr/Melox?style=for-the-badge&label=release&labelColor=17171a&color=be1e2d" alt="Latest release"></a> <a href="https://github.com/shivankthakurr/Melox/releases"><img src="https://img.shields.io/github/downloads/shivankthakurr/Melox/total?style=for-the-badge&label=downloads&labelColor=17171a&color=be1e2d" alt="Downloads"></a> <img src="https://img.shields.io/badge/android-8.0%2B-be1e2d?style=for-the-badge&labelColor=17171a" alt="Android 8.0 or newer"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-be1e2d?style=for-the-badge&labelColor=17171a" alt="GPL-3.0 license"></a>
 
+<h3>by <a href="https://shivankthakur.com">Shivank Thakur</a></h3>
+
 **[Download](#download)** · **[Listen together](#listen-together)** · **[Features](#everything-in-one-place)** · **[Community](#community)** · **[Support Melox](#support-melox)**
 
 </div>
